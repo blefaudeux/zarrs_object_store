@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/zarrs/zarrs/compare/zarrs_object_store-v0.7.0...HEAD)
 
+### Added
+- Add trusted publishing
+
 ### Changed
 - Move from the `zarrs` monorepo to `https://github.com/zarrs/zarrs_object_store`
 
